@@ -1,0 +1,6 @@
+- <a href="#overview">Overview</a>
+- <a href="#screenshots">Screenshots</a>
+- <a href="#contributions">Contributions</a>
+- <a href="#project-status">Project Status</a>
+- <a href="#contacts">Contacts</a>
+- <a href="#license-and-purpose-of-the-project">License and purpose of the project</a>
